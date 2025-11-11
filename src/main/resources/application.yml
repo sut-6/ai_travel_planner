@@ -1,0 +1,5 @@
+spring:
+  config:
+    name: travel_agent_assistant
+  profiles:
+    active: dev

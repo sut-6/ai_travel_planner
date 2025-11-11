@@ -1,0 +1,27 @@
+server:
+  port: 8001
+  servlet:
+    # 大模型编码
+    encoding:
+      charset: utf-8
+      force: true
+      enabled: true
+
+# 数据库配置；启动时配置数据库资源信息
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://115.190.216.164:13306/travel_plan?useSSL=false&serverTimezone=Asia/Shanghai&characterEncoding=utf8
+    username: root
+    password: 123456
+  ai:
+    dashscope:
+#      api-key:
+      base-url: https://dashscope.aliyuncs.com/compatible-mode/v1
+mybatis-plus:
+  type-aliases-package: com.llm.entity # 别名扫描包
+# 日志
+#logging:
+#  level:
+#    root: info
+#  config: classpath:logback-spring.xml
